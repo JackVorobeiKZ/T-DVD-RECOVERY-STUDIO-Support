@@ -1,0 +1,107 @@
+SOURCES OF FFMPEG AND ITS LIBRARIES
+
+T-DVD RECOVERY STUDIO contains an unchanged build of FFmpeg in the folder "ffmpeg", under the GNU LGPL version 3 or later.
+Everything needed to make that build again is public. These are the exact revisions:
+
+FFmpeg n8.1.4-45-gf8dfad3613
+  https://github.com/FFmpeg/FFmpeg/tree/f8dfad36134d31b03ddeeae99437f158578bb4bd
+Scripts, patches and configuration of the build (variant win64-lgpl-shared, 8.1)
+  https://github.com/BtbN/FFmpeg-Builds/tree/a205323295fe2ab7b3b7c459c73cd5b025fdce48
+The build itself
+  https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-12-24-14-01
+  ffmpeg-n8.1.4-45-gf8dfad3613-win64-lgpl-shared-8.1.zip
+  SHA-256 728142245d1275ef2276c6dbc4274a163590655610c3d432adad2837a775bca9
+
+Libraries that are linked into it, or that its build uses:
+  https://github.com/meganz/mingw-std-threads/tree/c931bac289dd431f1dd30fc4a5d1a7be36668073
+  https://git.code.sf.net/p/mingw-w64/mingw-w64.git  revision fa932e4a585d459b0bb63ffae29fd74b8a67a24a
+  https://git.savannah.gnu.org/git/libiconv.git  revision 71d2eed23e94264abb1fff81a2caedff0a6ce170
+  https://git.savannah.gnu.org/git/gnulib.git  revision 8682727b796eb810e023bcdbe9a92f3ae6089952
+  https://github.com/madler/zlib/tree/3a4e51569cbdf19726935cd308e69d395d051935
+  https://github.com/fribidi/fribidi/tree/15393e4937aa95bcf865d92143735746aeb654fa
+  https://github.com/BtbN/gmplib/tree/f9095918ead819c0a2340232891b5acac24b8085
+  https://github.com/xiph/ogg/tree/06a5e0262cdc28aa4ae6797627a783b5010440f0
+  https://github.com/glennrp/libpng/tree/cd08bc1a156bbea2a981977936c7405d985a06f6
+  https://github.com/GNOME/libxml2/tree/83ef3a465137a5cbddd9a41a3f426ffb105d6510
+  https://github.com/openssl/openssl/tree/openssl-3.6.5
+  https://github.com/tukaani-project/xz/tree/59fe283691c0d18793e3aad43cdf45ea700a3972
+  https://github.com/google/brotli/tree/eb91887887564007363be8e098a1809bae3967b0
+  https://gitlab.freedesktop.org/freetype/freetype/-/tree/84255ea20269cfc0f92fd15cdfcd8afa1e7e9c8c
+  https://gitlab.freedesktop.org/fontconfig/fontconfig/-/tree/170b98cfabfb988b9e83b5e2b79f57b1b0e24f7a
+  https://github.com/harfbuzz/harfbuzz/tree/8b91135df759d0a43ae1774ca9a9f4d2e07eb7fd
+  https://github.com/mm2/Little-CMS/tree/98220431139b5d71a9543fa8505e94846dc8fcdf
+  https://github.com/libffi/libffi/tree/720d8f0c4f3f9b22135ab766c47fb5769cfcd41f
+  https://github.com/libsndfile/libsamplerate/tree/0844c208f683527c08ea8a80acc13b398aa9c8bf
+  https://code.videolan.org/videolan/libudfread/-/tree/8394f9d70c83138e87a688b65af07f4caa6119ec
+  https://github.com/adah1972/libunibreak/tree/9266fa15190eb2017476e6315b5176143a8f80b3
+  https://github.com/xiph/vorbis/tree/1b75110b5a2754ba1931d82dd83cb822b266a21d
+  https://github.com/KhronosGroup/OpenCL-Headers/tree/7bb4d0f409b4f8087e1a978f67f508d6fe9f2e7f
+  https://github.com/KhronosGroup/OpenCL-ICD-Loader/tree/0681b9e7c4dca4ce378cf09dbf299de28ff545ac
+  https://github.com/PCRE2Project/pcre2/tree/4f51bb7a506f8e2c7b89cfe08a8c07c832f5ad50
+  https://gitlab.freedesktop.org/pixman/pixman/-/tree/b88b92e512a33a222e08352e87ff90a57d33c7b5
+  https://github.com/Netflix/vmaf/tree/159f2da61118d3b9f20f0ae39cf6bfa7a6057a82
+  https://github.com/Cyan4973/xxHash/tree/2ec67caeb18ec15ae60c0853174331089acddfc0
+  https://github.com/facebook/zstd/tree/9943ea1f2693dc150750b9b90ab728544431091d
+  https://github.com/KhronosGroup/Vulkan-Headers/tree/v1.4.372
+  https://github.com/BtbN/Vulkan-Shim-Loader/tree/65b3936528cd92eb4ea3de485d03f858a3850484
+  https://github.com/google/shaderc/tree/3a6c74a0bd91523d55f9b7a134a5e87a353743c1
+  https://github.com/KhronosGroup/SPIRV-Cross/tree/41c2648c7d1d45b9c97922af2f6ad75e26802c29
+  https://github.com/KhronosGroup/SPIRV-Headers/tree/ce4f29cd5a7b810166292fcf2bb0f7fb9918c60e
+  https://github.com/GPUOpen-LibrariesAndSDKs/AMF/tree/57ee0cfb0e1a08d9041f77435653794c1b012be0
+  https://aomedia.googlesource.com/aom/+/e0998479b3383b3e7f1cc62b5d8d44594e99287e
+  https://github.com/acoustid/chromaprint/tree/3b38c100022bdfb49be7797c4828a476f1621d55
+  https://code.videolan.org/videolan/dav1d/-/tree/5d6387559f488f5f5216b8d057a917979c768e2b
+  https://github.com/FFmpeg/nv-codec-headers/tree/f2053071ea93137255b6dcf42e9b4c9e0965a44e
+  https://github.com/FFmpeg/nv-codec-headers/tree/ced4f8eba3ba5dd431932cba17928f0dffdaeb2b
+  https://github.com/FFmpeg/nv-codec-headers/tree/833faee5f7b8d3f56444347c587f4aed11ee213f
+  https://github.com/libgme/game-music-emu/tree/579fc3b64ae20fe3c1adbd4561c44c9f222136b9
+  https://github.com/ultravideo/kvazaar/tree/e5f407fb94639e54ad9be62013d692dd0445fbbf
+  https://github.com/v-novaltd/LCEVCdec/tree/86aa4348d8418b04e25dba622bb74d57639a7dfb
+  https://github.com/nkoriyama/aribb24/tree/5e9be272f96e00f15a2f3c5f8ba7e124862aec38
+  https://github.com/xqq/libaribcaption/tree/f1fb3be467dab1418a114439e2e74924d93bfbb0
+  https://github.com/libass/libass/tree/cd8fce77b7d7886cee431d8a8b168779df518596
+  https://code.videolan.org/videolan/libbluray/-/tree/c0aaaab2150192aa329dd11c5531db545e5d902b
+  https://github.com/libjxl/libjxl/tree/191cf7e134add38459a460624ddb5fe7a16a176c
+  https://svn.code.sf.net/p/lame/svn/trunk/lame  revision 7175
+  https://github.com/xiph/opus/tree/02ba31e11009478dfde4a0604f2e56a8cefd7548
+  https://code.videolan.org/videolan/libplacebo/-/tree/aaafef9d3f42daadb89511a04a83f6355443abae
+  https://github.com/ARMmbed/mbedtls/tree/v4.3.0
+  https://code.videolan.org/rist/librist/-/tree/3f2755d1e0946a256553f024b3d438587ee78ede
+  https://github.com/GNOME/glib/tree/e712095f35f4f4d6398eece956869268b8c7c17c
+  https://gitlab.freedesktop.org/cairo/cairo/-/tree/2b02ee86bd1595c1a354ec676324f7a323189fd3
+  https://github.com/GNOME/pango/tree/f6fbb7cc45e577fa95c95ee434282613b87822a7
+  https://github.com/GNOME/librsvg/tree/96cfcc3fd91df21ba982117dc8459f293837c908
+  https://gitlab.com/libssh/libssh-mirror/-/tree/61243d661d938c8aada4983039ec05ce31822b2d
+  https://github.com/xiph/theora/tree/28fd5ec77f0ad0e07a371cef1047828116f6bd8a
+  https://chromium.googlesource.com/webm/libvpx/+/58d53b38c782b67b774b31a4701cfb0890aa6c40
+  https://chromium.googlesource.com/webm/libwebp/+/7dbad401961690e1803006f638add386ac38e6c4
+  https://github.com/zeromq/libzmq/tree/46493370217ac135246617fa2f6ac819d8b61bfc
+  https://github.com/lv2/lv2/tree/3c57dae600a5ad8d05acd53ee3490f7d91cb7be6
+  https://github.com/drobilla/serd/tree/3c7e7b1c1376083c4236e95f13e4f495dfb2e5cc
+  https://github.com/drobilla/zix/tree/3a026cd65b26eba0c8c60c7f8fdaa9acd97ba4b6
+  https://github.com/drobilla/sord/tree/4b5232bb91e7f2f1b84df384494d073fabbcd312
+  https://github.com/lv2/sratom/tree/9e8ee84eed502e6030ce8bb49694fd28542b08fc
+  https://github.com/lv2/lilv/tree/4b8f30055fa5cb4134a2eb45fc1555bc04289314
+  https://github.com/intel/libvpl/tree/ec718e8ede859f16d29c3cdeba3a3025031bc83d
+  https://github.com/kcat/openal-soft/tree/a4e571f67b1a0315d31585aea88609260d7402ab
+  https://github.com/AcademySoftwareFoundation/openapv/tree/c1d5c27c43b38345d9caa4fab23fb77384ec5179
+  https://git.code.sf.net/p/opencore-amr/code  revision 7dba8c32238418ce0b316a852b2224df586ca896
+  https://github.com/cisco/openh264/tree/d6f1960cdd746f6dc2702d90a4162d483b932782
+  https://github.com/uclouvain/openjpeg/tree/8314119b067c0fc77834731168daaebd379fdb12
+  https://github.com/OpenMPT/openmpt/tree/816a028e2c5c26ad49819b49ee4c04c2c324e35f
+  https://github.com/xiph/rav1e/tree/31435de9d76fddd38f6dcc31d4014574cebb2092
+  https://github.com/libsdl-org/SDL/tree/e6b2d02cab7a6e0948a607deeb9bcca795cc43f1
+  https://github.com/google/snappy/tree/946606459314e55d029c85f9a8c46f8809467f0f
+  https://git.code.sf.net/p/soxr/code  revision 945b592b70470e29f917f4de89b4281fbbd540c0
+  https://github.com/Haivision/srt/tree/562958a9947b6fb08cdd5cf4a5b6698dcd7afa36
+  https://github.com/AOMediaCodec/SVT-AV1/tree/997cac9ccb55ca91e763019df61d89e5981a490e
+  https://github.com/njh/twolame/tree/8715b3b365ea2294d0c86b341c6e03960e35ede1
+  https://github.com/uavs3/uavs3d/tree/0e20d2c291853f196c68922a264bcd8471d75b68
+  https://github.com/intel/libva/tree/ef55beca983c7a6b0fa43ca6ae45a5a8e27a5a42
+  https://github.com/vapoursynth/vapoursynth/tree/R82
+  https://github.com/fraunhoferhhi/vvenc/tree/529cef5f31baf6cf3cdd602c701e6314548164e7
+  https://github.com/sekrit-twc/zimg/tree/61d7ab240bcb28a8f3161d36a7d27fb1a0576167
+
+The publisher offers a copy of the sources of FFmpeg, of the build scripts and of its LGPL and MPL libraries, with checksums and licences:
+  https://github.com/JackVorobeiKZ/T-DVD-RECOVERY-STUDIO-Support/tree/main/third-party
+If an address does not work, write to the support contact on the page of the program in the Microsoft Store, and you will get the sources free of charge.

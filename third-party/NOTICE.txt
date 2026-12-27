@@ -1,0 +1,22 @@
+T-DVD RECOVERY STUDIO 1.0.0
+Copyright (C) 2026 tina.candle.kz
+
+The program works offline. It collects no data and sends nothing.
+It reads discs only and never writes to a disc. It does not remove copy protection.
+
+This program uses software of others, unchanged and in separate files:
+
+FFmpeg n8.1.4-45-gf8dfad3613 (folder "ffmpeg")
+  This software uses code of FFmpeg (https://ffmpeg.org) licensed under the LGPLv3 or later.
+  Licence: GNU LGPL version 3 or later, texts in FFmpeg-LICENSE.md, COPYING.LGPLv3.txt, COPYING.GPLv3.txt.
+  Libraries inside of it: texts in the folder "FFmpeg-libraries".
+  Sources of FFmpeg, of the libraries and of the build: SOURCES.txt. Copy: https://github.com/JackVorobeiKZ/T-DVD-RECOVERY-STUDIO-Support
+  The program only starts ffmpeg.exe and ffprobe.exe as programs of their own. They are not changed.
+  FFmpeg is a trademark of Fabrice Bellard. The FFmpeg project does not endorse this program.
+  Reverse engineering of the program for debugging changes to these libraries is allowed.
+
+.NET runtime and Windows Desktop runtime 10.0.15, Microsoft Corporation and .NET Foundation
+  Licence: MIT, texts in dotnet-LICENSE.txt, dotnet-THIRD-PARTY-NOTICES.txt, windowsdesktop-LICENSE.txt.
+
+H.264 video and AAC sound are made by the encoders of Windows and of the video card, not by the program.
+DVD is a trademark of DVD Format/Logo Licensing Corporation. This program is not connected with it.
